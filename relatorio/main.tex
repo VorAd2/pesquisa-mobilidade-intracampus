@@ -1,0 +1,57 @@
+\documentclass[a4paper]{article}
+
+\input{preambulo.tex}
+
+\begin{document}
+
+\input{sessoes/capa.tex}
+
+\input{sessoes/resumo.tex}
+
+\listofgraficos{}
+
+\newpage
+
+\listoftables
+
+\newpage
+
+\listofequations
+
+\newpage
+
+\section*{Lista de Abreviaturas}
+\begin{acronym}
+    \acro{AN1}{Abreviatura Número 1}
+\end{acronym}
+
+\newpage
+
+\tableofcontents
+
+\newpage
+
+\input{sessoes/introducao.tex}
+
+\input{sessoes/metodologia.tex}
+
+\input{sessoes/aplicacao-e-resultados.tex}
+
+\input{sessoes/consideracoes-finais.tex}
+
+% \addcontentsline{toc}{section}{Referências}
+
+% \begin{thebibliography}{99}
+
+% \bibitem[Bussab e Morettin, 2017]{bussab2010}
+% BUSSAB, W. de O.; MORETTIN, P. A. \textit{Estatística Básica}. 9. ed. São Paulo: Saraiva, 2017.
+
+% \end{thebibliography}
+
+\newpage 
+
+
+\nocite{bussab2010}
+\printbibliography[title={Referências}, heading=bibintoc]
+
+\end{document}

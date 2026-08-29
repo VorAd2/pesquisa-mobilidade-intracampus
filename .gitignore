@@ -1,0 +1,15 @@
+*.synctex.gz
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.gz
+*.pyc
+__pycache__/
+.DS_Store
+build/
+aux/

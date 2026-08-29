@@ -1,0 +1,93 @@
+%%%%%%%%%% CRIAÇÃO DA ESTRUTURA DO DOCUMENTO %%%%%%%%%%
+
+\usepackage{xcolor}
+\usepackage{xparse}
+\usepackage[margin=2cm]{geometry}
+\usepackage{listings}
+\usepackage{minted}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage[brazilian]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\addtolength{\skip\footins}{0.2cm}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{acronym}
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
+\usepackage{siunitx}
+\usepackage{float}
+\usepackage{tocloft}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\usepackage{pdfpages}
+\usepackage{keyval}
+\usepackage{hyperref}
+
+% \usepackage{abntex2cite}
+\usepackage[backend=biber, style=abnt]{biblatex}
+\usepackage{csquotes}
+\addbibresource{refs.bib}
+
+\usepackage{lipsum}
+
+% Adiciona as reticências para as seções (section)
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+% Renomeia o nome da tabela de conteúdos
+\renewcommand{\contentsname}{Sumário}
+
+% Configura o novo ambiente "gráfico" e cria a lista de gráficos
+\newfloat{grafico}{htbp}{logr}
+\floatname{grafico}{Gráfico}
+\newcommand{\listofgraficos}{\listof{grafico}{Lista de Gráficos}}
+
+%% Configura uma lista de equações (caso necessário)
+% 1. Define o nome da lista
+\newcommand{\listequationsname}{Lista de Equações}
+\newlistof{equations}{equ}{\listequationsname}
+
+% 2. Customiza o prefixo para ficar "Equação 1 -- "
+\renewcommand{\cftequationspresnum}{Equação }
+\renewcommand{\cftequationsaftersnum}{ -- }
+
+% 3. Aumenta o espaço reservado para o número (evita sobreposição com o texto)
+\setlength{\cftequationsnumwidth}{6em} 
+
+% 4. Adiciona as reticências
+\renewcommand{\cftequationsdotsep}{\cftdotsep}
+
+% 5. Iguala o tamanho do título ao da lista de tabelas
+\makeatletter
+\renewcommand{\listofequations}{%
+  \par\vspace{\cftbeforelottitleskip}%
+  {\noindent\cftlottitlefont\listequationsname\par}%
+  \vspace{\cftafterlottitleskip}%
+  \@starttoc{equ}%
+}
+\makeatother
+
+% 6. Cria o comando para adicionar a equação à lista
+\newcommand{\equations}[1]{%
+   \addcontentsline{equ}{equations}{\protect\numberline{\theequation}#1}\par}
+
+\lstset{
+    language=R,
+    basicstyle=\ttfamily\scriptsize,
+    keywordstyle=\color{blue},
+    commentstyle=\color{darkgray},
+    stringstyle=\color{red},
+    breaklines=true,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    frame=single,
+    showstringspaces=false,
+    inputencoding=utf8,
+    literate=
+      {á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+      {ã}{{\~a}}1 {õ}{{\~o}}1 {ç}{{\c{c}}}1 {Ç}{{\c{C}}}1
+      {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
+      {º}{{\textordmasfeminine}}1
+}
