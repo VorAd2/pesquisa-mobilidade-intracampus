@@ -50,7 +50,7 @@
 
 % 2. Customiza o prefixo para ficar "Equação 1 -- "
 \renewcommand{\cftequationspresnum}{Equação }
-\renewcommand{\cftequationsaftersnum}{ -- }
+\renewcommand{\cftequationsaftersnum}{ -- } % chktex 8
 
 % 3. Aumenta o espaço reservado para o número (evita sobreposição com o texto)
 \setlength{\cftequationsnumwidth}{6em} 
@@ -85,7 +85,7 @@
     showstringspaces=false,
     inputencoding=utf8,
     literate=
-      {á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+      {á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'\i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
       {ã}{{\~a}}1 {õ}{{\~o}}1 {ç}{{\c{c}}}1 {Ç}{{\c{C}}}1
       {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
       {º}{{\textordmasfeminine}}1
