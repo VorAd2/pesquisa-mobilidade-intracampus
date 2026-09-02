@@ -6,6 +6,11 @@
 *.bbl
 *.blg
 *.fls
+*.bcf
+*.equ
+*.logr
+*.lot
+*.run.xml
 *.fdb_latexmk
 *.gz
 *.pyc
