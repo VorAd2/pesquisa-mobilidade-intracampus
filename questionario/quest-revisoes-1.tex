@@ -28,13 +28,41 @@
 \definecolor{corMudancaBorda}{HTML}{2E86C1}
 
 % =========================================================================
-% AMBIENTE 'comparaquestao'
+% Como usar o ambiente "comparaquestao"
 %
 % Uso:
-%   \begin{comparaquestao}{<Título/Número da questão>}
-%     {<conteúdo da coluna ORIGINAL>}
-%     {<conteúdo da coluna REVISADA>}
-%     {<texto de "O que mudou", com citação ao livro>}
+%   \begin{comparaquestao}{1º Argumento: Título}
+%     { 2º Argumento: Versão original da questão.  }
+%     { 3º Argumento: Versão modificada da questão.}
+%     { 4º Argumento: Texto explicando a revisão.  }
+%   \end{comparaquestao}
+%
+%
+% Exemplo:
+%   \begin{comparaquestao}{<Questão X --- Idade do participante>}
+%     {
+%       Qual sua idade?
+%       \par\medskip
+%       \opc{12 anos}
+%       \opc{13 anos}
+%       \opc{15 anos}
+%     }
+%     {
+%       Qual a sua faixa etária?
+%       \par\medskip
+%       \opc{Abaixo de 12 anos}
+%       \opc{12 anos}
+%       \opc{13 anos}
+%       \opc{14 anos}
+%       \opc{15 anos}
+%       \opc{Acima de 15 anos}
+%     }
+%     {
+%       Alterada conjuctura da questão para melhor esclarecer, de maneira formal,
+%       o esperado do participante. \cite{uvw1900}
+%       Novas opções que englobam todas as faixas de idade possíveis e mais buscadas
+%       pelo questionário. \cite{xyz2020}
+%     }
 %   \end{comparaquestao}
 % =========================================================================
 
