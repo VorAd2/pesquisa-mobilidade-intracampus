@@ -9,6 +9,12 @@ do Campus do Pici em 2026.2}}
 
 \begin{document}
 
+\newcommand{\MontarQuestao}[4]{
+  \begin{quest}{}
+    #3
+  \end{quest}
+}
+
 \twocolumn[
   \maketitle
   \vspace{-1.3cm}
@@ -26,58 +32,15 @@ do Campus do Pici em 2026.2}}
 
 \section{Perfil do Entrevistado}
 
-\begin{quest}{1. Faixa etária}
-  Qual sua faixa etária?
-  \vspace{2pt}\par
-  \opc{Até 18 anos}
-  \opc{19 a 21 anos}
-  \opc{22 a 24 anos}
-  \opc{25 a 29 anos}
-  \opc{30 anos ou mais}
-\end{quest}
+\input{../question_bank/q01.tex}
 
-\begin{quest}{2. Gênero}
-  Qual o seu gênero?
-  \vspace{2pt}\par
-  \opc{Feminino}
-  \opc{Masculino}
-  \opc{Não binário}
-  \opc{Outro}
-  \opc{Prefiro não informar}
-\end{quest}
+\input{../question_bank/q02.tex}
 
-\begin{quest}{3. Grau de formação}
-  Qual o seu grau de formação atual?
-  \vspace{2pt}\par
-  \opc{Graduação}
-  \opc{Especialização}
-  \opc{Mestrado}
-  \opc{Doutorado}
-  \opc{Outro: \underline{\hspace{2.3cm}}}
-\end{quest}
+\input{../question_bank/q03.tex}
 
-\begin{quest}{4. Unidade acadêmica}
-  A qual unidade acadêmica você pertence?
-  \vspace{2pt}\par
-  \opc{ICA -- Instituto de Cultura e Arte}
-  \opc{CC -- Centro de Ciências}
-  \opc{CCA -- Centro de Ciências Agrárias}
-  \opc{IEFES -- Instituto de Educação Física e Esportes}
-  \opc{CT -- Centro de Tecnologia}
-  \opc{UFC Virtual}
-  \opc{Outro: \underline{\hspace{2.3cm}}}
-\end{quest}
+\input{../question_bank/q04.tex}
 
-\begin{quest}{5. Renda familiar}
-  Qual a sua renda familiar?
-  \vspace{2pt}\par
-  \opc{Até 1 salário mínimo (SM)}
-  \opc{De 1 a 3 SM}
-  \opc{De 3 a 5 SM}
-  \opc{De 5 a 10 SM}
-  \opc{Mais de 10 SM}
-  \opc{Prefiro não informar}
-\end{quest}
+\input{../question_bank/q05.tex}
 
 \section{Cronograma}
 

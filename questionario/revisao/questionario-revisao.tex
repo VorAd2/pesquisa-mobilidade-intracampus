@@ -1,6 +1,8 @@
 \documentclass[11pt,a4paper]{article}
 \input{../config/preamble-revisao.tex}
 
+
+
 \title{\textbf{Revisão do Questionário 1}\\[4pt]
 \large Perfis de Deslocamento e Uso das Modalidades Gratuitas de Transporte\\
 por parte dos Alunos do Campus do Pici em 2026.2}
@@ -8,6 +10,11 @@ por parte dos Alunos do Campus do Pici em 2026.2}
 \date{Revisão elaborada com base em \textcite{vieira2009}}
 
 \begin{document}
+
+\newcommand{\MontarQuestao}[4]{
+  \begin{comparaquestao}{#1}{#2}{#3}{#4}
+  \end{comparaquestao}
+}
 
 \maketitle
 
@@ -39,102 +46,23 @@ Antes de detalhar cada questão, dois pontos gerais merecem destaque:
         corrigido em cada questão abaixo.
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \section{Caracterização da Amostra}
 
-\begin{comparaquestao}{Questão 1 --- Faixa etária}
-  {Qual sua faixa etária?\par\medskip
-    \opc{\underline{\hspace{3cm}}}}
-  {Qual sua faixa etária?\par\medskip
-    \opc{Até 18 anos}
-    \opc{19 a 21 anos}
-    \opc{22 a 24 anos}
-    \opc{25 a 29 anos}
-    \opc{30 anos ou mais}}
-  {A questão fechada não trazia nenhuma alternativa. Segui o exemplo do
-    próprio livro para ``faixa de idade''
-    \parencite[Cap.~3, Seção~3.1]{vieira2009}, definindo classes adequadas ao
-    público de estudantes de graduação a doutorado, em vez de deixar a
-    resposta sem estrutura.}
-\end{comparaquestao}
+\input{../question_bank/q01.tex}
 
 \pagebreak
 
-\begin{comparaquestao}{Questão 2 --- Gênero}
-  {\opc{Feminino}
-    \opc{Masculino}
-    \opc{Não binário}
-    \opc{Outro / Prefiro não informar}}
-  {\opc{Feminino}
-    \opc{Masculino}
-    \opc{Não binário}
-    \opc{Outro}
-    \opc{Prefiro não informar}}
-  {O livro recomenda perguntar (e oferecer) uma coisa de cada vez, mantendo
-    as alternativas mutuamente exclusivas
-    \parencite[Cap.~4, Seção~4.2.1; Cap.~3, Seção~3.3.1.1]{vieira2009}. ``Outro
-    gênero'' e ``recusa em informar'' são respostas de natureza diferente e
-    foram separadas em duas opções.}
-\end{comparaquestao}
+\input{../question_bank/q02.tex}
 
-\begin{comparaquestao}{Questão 3 --- Grau de formação}
-  {\opc{Graduação}
-    \opc{Especialização}
-    \opc{Mestrado}
-    \opc{Doutorado}
-    \opc{Outro}}
-  {\opc{Graduação}
-    \opc{Especialização}
-    \opc{Mestrado}
-    \opc{Doutorado}
-    \opc{Outro: \underline{\hspace{2cm}}}}
-  {Sem alteração estrutural. Acrescentei apenas uma linha em branco após
-    ``Outro'', seguindo o modelo do livro para categorias de escape
-    \parencite[Cap.~3, Seção~3.3.1.2, exemplo da questão sobre
-      religião]{vieira2009}.}
-\end{comparaquestao}
+\input{../question_bank/q03.tex}
 
-\begin{comparaquestao}{Questão 4 --- Unidade acadêmica}
-  {\opc{ICA -- Instituto de Cultura e Arte}
-    \opc{CC -- Centro de Ciências}
-    \opc{CCA -- Centro de Ciências Agrárias}
-    \opc{IEFES -- Instituto de Educação Física e Esportes}
-    \opc{CT -- Centro de Tecnologia}
-    \opc{UFC Virtual}}
-  {\opc{ICA -- Instituto de Cultura e Arte}
-    \opc{CC -- Centro de Ciências}
-    \opc{CCA -- Centro de Ciências Agrárias}
-    \opc{IEFES -- Instituto de Educação Física e Esportes}
-    \opc{CT -- Centro de Tecnologia}
-    \opc{UFC Virtual}
-    \opc{Outro: \underline{\hspace{2cm}}}}
-  {As opções de uma questão fechada precisam ser \emph{inclusivas} --
-    nenhum respondente pode ficar sem categoria
-    \parencite[Cap.~3, Seção~3.3.1.2]{vieira2009}. Sem uma opção de escape,
-    alunos de unidades não listadas ficariam sem resposta válida.}
-\end{comparaquestao}
+\input{../question_bank/q04.tex}
 
 \pagebreak
 
-\begin{comparaquestao}{Questão 5 --- Renda familiar}
-  {Qual a sua renda familiar?\par\medskip
-    \opc{\underline{\hspace{3cm}}}}
-  {Qual a sua renda familiar?\par\medskip
-    \opc{Até 1 salário mínimo (SM)}
-    \opc{De 1 a 3 SM}
-    \opc{De 3 a 5 SM}
-    \opc{De 5 a 10 SM}
-    \opc{Mais de 10 SM}
-    \opc{Prefiro não informar}}
-  {Duas correções combinadas: (1) perguntas sobre renda estão entre as mais
-    sujeitas a respostas pouco verdadeiras quando feitas de forma direta e
-    aberta \parencite[Cap.~4, Seção~4.2.5, ``Cuidado com a pergunta direta'';
-      Seção~4.3.6, viés por constrangimento]{vieira2009} -- por isso a questão
-    passou a ser fechada, em faixas, com a opção ``Prefiro não informar''.
-    (2) Ao transformar uma variável numérica em classes, o livro alerta
-    contra ``adivinhar'' faixas arbitrárias
-    \parencite[Cap.~3, Seção~3.1]{vieira2009} -- usei o padrão de múltiplos de
-    salário mínimo, já consagrado em pesquisas socioeconômicas brasileiras.}
-\end{comparaquestao}
+\input{../question_bank/q05.tex}
 
 \section{Perfil de Convivência}
 
