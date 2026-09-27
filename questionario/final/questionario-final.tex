@@ -1,80 +1,5 @@
 \documentclass[10pt,a4paper]{article}
-
-% ---------- Pacotes ----------
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[brazilian]{babel}
-\usepackage{geometry}
-\geometry{a4paper, margin=1cm, top= 2cm, bottom=2cm, columnsep=0.6cm}
-\usepackage{amssymb}      % \square
-\usepackage[most]{tcolorbox}
-\tcbuselibrary{breakable, skins}
-\usepackage{enumitem}
-\usepackage{multicol}
-\usepackage{titlesec}
-\usepackage{parskip}
-\usepackage{ragged2e}
-\usepackage{fancyhdr}
-\usepackage{lastpage}
-
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-
-% ---------- Cabeçalho / rodapé ----------
-\pagestyle{fancy}
-\fancyhf{}
-\renewcommand{\headrulewidth}{0.4pt}
-\fancyhead[L]{\footnotesize Perfis de Deslocamento -- Campus do Pici (2026.2)}
-\fancyhead[R]{\footnotesize Questionário 1}
-\fancyfoot[C]{\footnotesize Página \thepage\ de \pageref{LastPage}}
-
-% ---------- Espaçamento de títulos de seção ----------
-\titlespacing*{\section}{0pt}{6pt}{4pt}
-\titleformat{\section}{\normalfont\bfseries\large}{\thesection.}{0.5em}{}
-
-% ---------- Caixa quadrada de pergunta ----------
-\tcbset{
-  perguntabox/.style={
-    enhanced,
-    unbreakable,
-    colback=white,
-    colframe=black,
-    boxrule=0.6pt,
-    arc=0pt,               % cantos quadrados
-    outer arc=0pt,
-    left=5pt, right=5pt, top=3pt, bottom=4pt,
-    before skip=6pt, after skip=6pt,
-    boxsep=1pt,
-    fontupper=\small
-  }
-}
-
-\newtcolorbox[auto counter]{quest}[1]{
-  perguntabox,
-  title=Pergunta \thetcbcounter,
-  fonttitle=\bfseries\small,
-  coltitle=black,
-  colbacktitle=black!8,
-  colframe=black,
-  attach boxed title to top left={yshift=-1.5mm, xshift=2mm},
-  boxed title style={boxrule=0.4pt, arc=0pt, colback=black!8, colframe=black},
-  top=5mm
-}
-
-% Checkbox
-\newcommand{\opc}[1]{$\square$~#1\\}
-
-% Linha para resposta aberta curta
-\newcommand{\linhacurta}{\dotfill\\}
-
-% Bloco de linhas para resposta aberta (até 4 linhas)
-\newcommand{\linhaslongas}[1]{%
-  \par\vspace{2pt}
-  \ifnum#1>0 \rule{\linewidth}{0.3pt}\\[6pt]\fi
-  \ifnum#1>1 \rule{\linewidth}{0.3pt}\\[6pt]\fi
-  \ifnum#1>2 \rule{\linewidth}{0.3pt}\\[6pt]\fi
-  \ifnum#1>3 \rule{\linewidth}{0.3pt}\\[6pt]\fi
-}
+\input{../config/preamble-final.tex}
 
 \title{\vspace{-1.3cm}\textbf{Perfis de Deslocamento e Uso das Modalidades\\
 Gratuitas de Transporte por parte dos Alunos\\
@@ -88,11 +13,11 @@ do Campus do Pici em 2026.2}}
   \maketitle
   \vspace{-1.3cm}
   \begin{center}
-  \small Este questionário tem como objetivo entender como você se desloca
-  dentro do Campus do Pici e qual o seu perfil de uso das modalidades
-  gratuitas de transporte oferecidas pela universidade. Suas respostas
-  são anônimas e serão utilizadas exclusivamente para fins de pesquisa
-  acadêmica.
+    \small Este questionário tem como objetivo entender como você se desloca
+    dentro do Campus do Pici e qual o seu perfil de uso das modalidades
+    gratuitas de transporte oferecidas pela universidade. Suas respostas
+    são anônimas e serão utilizadas exclusivamente para fins de pesquisa
+    acadêmica.
   \end{center}
   \vspace{0.3cm}
   \hrule
@@ -163,7 +88,7 @@ do Campus do Pici em 2026.2}}
   \opc{1} \opc{2} \opc{3} \opc{4} \opc{5} \opc{6}
   \vspace{2pt}\par
   {\footnotesize\itshape Se você respondeu 0, pode encerrar o questionário
-  aqui -- as próximas questões tratam do deslocamento até o campus.}
+    aqui -- as próximas questões tratam do deslocamento até o campus.}
 \end{quest}
 
 \begin{quest}{7. Horário de chegada}
@@ -331,8 +256,8 @@ do Campus do Pici em 2026.2}}
 
 \vfill
 \begin{center}
-\footnotesize Obrigado por participar! Suas respostas são muito importantes
-para esta pesquisa.
+  \footnotesize Obrigado por participar! Suas respostas são muito importantes
+  para esta pesquisa.
 \end{center}
 
 \end{document}

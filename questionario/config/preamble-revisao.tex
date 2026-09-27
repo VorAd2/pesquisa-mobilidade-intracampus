@@ -1,0 +1,109 @@
+
+
+% ---------- Pacotes ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{geometry}
+\geometry{a4paper, margin=1.5cm}
+\usepackage{amssymb}      % \square
+\usepackage{longtable}    % tabela que quebra entre páginas
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable, skins}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{parskip}
+%\usepackage[round,authoryear]{natbib} % citações internas via ref.bib
+
+\usepackage{csquotes}
+\usepackage[style=authoryear, backend=biber]{biblatex}
+\addbibresource{../ref.bib}
+
+% ---------- Cores ----------
+\definecolor{corOriginal}{HTML}{FBEAEA}
+\definecolor{corOriginalBorda}{HTML}{B03A2E}
+\definecolor{corRevisada}{HTML}{E9F7EF}
+\definecolor{corRevisadaBorda}{HTML}{1E8449}
+\definecolor{corMudanca}{HTML}{EAF2F8}
+\definecolor{corMudancaBorda}{HTML}{2E86C1}
+
+% =========================================================================
+% Como usar o ambiente "comparaquestao"
+%
+% Uso:
+%   \begin{comparaquestao}{1º Argumento: Título}
+%     { 2º Argumento: Versão original da questão.  }
+%     { 3º Argumento: Versão modificada da questão.}
+%     { 4º Argumento: Texto explicando a revisão.  }
+%   \end{comparaquestao}
+%
+%
+% Exemplo:
+%   \begin{comparaquestao}{<Questão X --- Idade do participante>}
+%     {
+%       Qual sua idade?
+%       \par\medskip
+%       \opc{12 anos}
+%       \opc{13 anos}
+%       \opc{15 anos}
+%     }
+%     {
+%       Qual a sua faixa etária?
+%       \par\medskip
+%       \opc{Abaixo de 12 anos}
+%       \opc{12 anos}
+%       \opc{13 anos}
+%       \opc{14 anos}
+%       \opc{15 anos}
+%       \opc{Acima de 15 anos}
+%     }
+%     {
+%       Alterada conjuctura da questão para melhor esclarecer, de maneira formal,
+%       o esperado do participante. \cite{uvw1900}
+%       Novas opções que englobam todas as faixas de idade possíveis e mais buscadas
+%       pelo questionário. \cite{xyz2020}
+%     }
+%   \end{comparaquestao}
+% =========================================================================
+
+\newenvironment{comparaquestao}[4]{%
+  \par\addvspace{1.2em}
+  \noindent\textbf{\large #1}\par\addvspace{0.4em}
+
+  \begin{longtable}{%
+      @{}p{0.48\textwidth}@{\hspace{0.03\textwidth}}p{0.48\textwidth}@{}}
+    \cellcolor{corOriginal!60}\textcolor{corOriginalBorda}{\textbf{Versão original}}         &
+    \cellcolor{corRevisada!60}\textcolor{corRevisadaBorda}{\textbf{Versão revisada}}           \\[2pt]
+    \hline
+    \endfirsthead
+    \cellcolor{corOriginal!60}\textcolor{corOriginalBorda}{\textbf{Versão original (cont.)}} &
+    \cellcolor{corRevisada!60}\textcolor{corRevisadaBorda}{\textbf{Versão revisada (cont.)}}   \\[2pt]
+    \hline
+    \endhead
+    \arrayrulecolor{black!30}
+    #2
+                                                                                             &
+    #3
+    \\
+  \end{longtable}
+
+  \begin{tcolorbox}[
+      breakable,
+      boxrule=0.6pt,
+      arc=1.5mm,
+      left=6pt, right=6pt, top=4pt, bottom=4pt,
+      title={Revisão feita},
+      fonttitle=\bfseries\small,
+      coltitle=white
+    ]
+    \small #4
+  \end{tcolorbox}
+}{%
+  \par\addvspace{0.8em}
+}
+
+% Comando auxiliar para caixa de opção (checkbox)
+\newcommand{\opc}[1]{$\square$~#1\par}
