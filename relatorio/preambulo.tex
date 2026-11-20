@@ -28,7 +28,7 @@
 \usepackage{keyval}
 \usepackage{hyperref}
 
-\usepackage[backend=biber, style=abnt]{biblatex}
+\usepackage[backend=biber, style=abnt, maxnames=99]{biblatex}
 \usepackage{csquotes}
 \addbibresource{refs.bib}
 
@@ -55,7 +55,7 @@
 \renewcommand{\cftequationsaftersnum}{ -- } % chktex 8
 
 % 3. Aumenta o espaço reservado para o número (evita sobreposição com o texto)
-\setlength{\cftequationsnumwidth}{6em} 
+\setlength{\cftequationsnumwidth}{6em}
 
 % 4. Adiciona as reticências
 \renewcommand{\cftequationsdotsep}{\cftdotsep}
@@ -72,23 +72,23 @@
 
 % 6. Cria o comando para adicionar a equação à lista
 \newcommand{\equations}[1]{%
-   \addcontentsline{equ}{equations}{\protect\numberline{\theequation}#1}\par}
+  \addcontentsline{equ}{equations}{\protect\numberline{\theequation}#1}\par}
 
 \lstset{
-    language=R,
-    basicstyle=\ttfamily\scriptsize,
-    keywordstyle=\color{blue},
-    commentstyle=\color{darkgray},
-    stringstyle=\color{red},
-    breaklines=true,
-    numbers=left,
-    numberstyle=\tiny\color{gray},
-    frame=single,
-    showstringspaces=false,
-    inputencoding=utf8,
-    literate=
-      {á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'\i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
-      {ã}{{\~a}}1 {õ}{{\~o}}1 {ç}{{\c{c}}}1 {Ç}{{\c{C}}}1
-      {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
-      {º}{{\textordmasfeminine}}1
+  language=R,
+  basicstyle=\ttfamily\scriptsize,
+  keywordstyle=\color{blue},
+  commentstyle=\color{darkgray},
+  stringstyle=\color{red},
+  breaklines=true,
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  frame=single,
+  showstringspaces=false,
+  inputencoding=utf8,
+  literate=
+    {á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'\i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+    {ã}{{\~a}}1 {õ}{{\~o}}1 {ç}{{\c{c}}}1 {Ç}{{\c{C}}}1
+    {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
+    {º}{{\textordmasfeminine}}1
 }
