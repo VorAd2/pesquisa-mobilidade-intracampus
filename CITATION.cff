@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Se você utilizar este repositório, seus scripts ou dados em sua pesquisa, por favor cite-o conforme os metadados abaixo."
+title: "Perfis de Deslocamento e Aderência aos Meios Gratuitos de Locomoção, dentro do Campus do Pici, dos alunos de Técnicas de Pesquisa em Estatística em 2026.2"
+type: software
+authors:
+  - family-names: "Albuquerque"
+    given-names: "Antônio Gabriel Sena de"
+  - family-names: "Castro"
+    given-names: "Vitor Alexandre Oliveira de"
+  - family-names: "Lira"
+    given-names: "Vitor Adriano Carneiro"
+  - family-names: "Silva"
+    given-names: "Lucas Alves"
+  - family-names: "Silva"
+    given-names: "Victor Baldassarri Gouveia da"
+date-released: 2026-11-22
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/Triple-V-LS/pesquisa-jacqueline"
+keywords:
+  - "deslocamento circular"
+  - "mobilidade ativa"
+  - "Campus do Pici"
+  - "pesquisa exploratório-descritiva"
+  - "survey"
+  - "estatística"
