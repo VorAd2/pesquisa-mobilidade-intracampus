@@ -54,4 +54,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lobortis ferment
 Este repositório adota licenciamento duplo para adequar-se à natureza distinta dos arquivos disponibilizados:
 
 * **Código de análise (`MIT License`):** Todos os scripts em Python e *notebooks* Jupyter estão licenciados sob a [MIT License](./LICENSE).
-* **Dados, LaTeX, Questionário e Relatório (`CC BY 4.0`):** Os arquivos-fonte em LaTeX (`.tex`, `.bib`), o instrumento de coleta, o banco de dados anonimizado e o relatório final em PDF estão licenciados sob a [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Você pode compartilhar e adaptar esses materiais, desde que atribua o devido crédito aos autores.
+* **Dados, LaTeX, Questionário e Relatório (`CC BY 4.0`):** Os arquivos-fonte em LaTeX, o instrumento de coleta, o banco de dados anonimizado e o relatório final em PDF estão licenciados sob a [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Você pode compartilhar e adaptar esses materiais, desde que atribua o devido crédito aos autores.
