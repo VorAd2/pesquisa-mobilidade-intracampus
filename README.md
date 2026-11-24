@@ -40,6 +40,7 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 ---
 
 ## Principais Tecnologias
+- Git / GitHub
 - Python / Jupyter Notebook
 - LaTeX
 - Visual Studio Code
