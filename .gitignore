@@ -18,5 +18,7 @@ __pycache__/
 .DS_Store
 build/
 aux/
+codigo/.venv
+.python-version
 
 docs
