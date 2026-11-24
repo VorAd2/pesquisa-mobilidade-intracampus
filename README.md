@@ -16,7 +16,7 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 ---
 
 ## Sumário
-- [Objetivos](#objetivos-da-pesquisa)
+- [Eixos](#eixos-da-análise)
 - [Resultados](#principais-resultados)
 - [Tecnologias](#principais-tecnologias)
 - [Como Executar Notebooks](#como-executar-notebooks)
@@ -24,10 +24,12 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 
 ---
 
-## Objetivos da Pesquisa
+## Eixos da Análise
 
-- **Objetivo 1:** Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lobortis fermentum justo eu sollicitudin. Praesent hendrerit pharetra elit eget porta.
-- **Objetivo 2:** Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lobortis fermentum justo eu sollicitudin. Praesent hendrerit pharetra elit eget porta.
+- **Caracterização:** Realiza caracterização básica da amostra, extraindo informações relacionadas à faixa etária e à renda familiar por exemplo.
+- **Perfil de Convivência:** Constrói perfis de convivência da amostra, extraindo, por exemplo, métricas ligadas ao número de dias presente no campus e à faixa horária de partida.
+- **Perfil de Deslocamento:** Constrói perfis de deslocamento da amostra, mapeando preferências por modalidades de locomoção circular.
+- **Percepção:** Avalia a percepção pessoal da amostra no uso de suas preferências de deslocamento.
 
 ---
 
