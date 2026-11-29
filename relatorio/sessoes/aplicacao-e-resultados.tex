@@ -1,9 +1,540 @@
 \section{Aplicação e Resultados}
+Nesta seção, será demonstrado a forma como as análises das variáveis inclusas no formulário foram realizadas. Cada pergunta do formulário pôde ser transformada em uma variável a ser analisada, sendo possível, assim, realizar o perfil descritivo da amostra (como as características como faixa etária, gênero, renda, etc, modal), bem como análises bidimensionais relevantes a serem mencionadas nos momentos necessários.
 
 \subsection{Estatísticas Descritivas}
+De forma descritiva, com os resultados obtidos no formulário aplicado na turma de Técnicas de Pesquisa em Estatística, é possível realizar um perfil geral das pessoas que responderam ao questionário e qual a percepção generalizada em relação às formas de transporte existentes.
 
-\subsection{Análise Gráfica}
+Com base nisso, o perfil de convivência da turma foi traçado para entender as características gerais dos alunos que responderam a pesquisa.
+
+    \begin{table}[H]
+        \centering
+        \caption{Perfil de convivência}
+        \vspace{1pt}
+        \label{tab:perfil_convivencia}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lll}
+            \toprule
+            Variável & Resposta mais comum & \% da amostra \\
+            \midrule
+            Faixa etária & 18 a 21 anos & 66,7 \\
+            Gênero & Masculino & 69,7 \\
+            Dias no campus por semana & 5 & 87,9 \\
+            Horas no campus por semana & 30 a 40 horas & 33,3 \\
+            Horário de chegada & 7h01 às 9h00 & 90,9 \\
+            Horário de saída & 16h01 às 18h00 & 48,5 \\
+            \bottomrule
+            \end{tabular*}
+    \end{table}
+
+    Além disso, também foi realizado um perfil de deslocamento, indicando o que foi mais comumente respondido em cada categoria.
+
+    \begin{table}[H]
+        \centering
+        \caption{Perfil de deslocamento}
+        \vspace{1pt}
+        \label{tab:perfil_deslocamento}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lll}
+            \toprule
+            Variável & Resposta mais comum & \% da amostra \\
+            \midrule
+            1ª opção de entrada & A Pé & 45,5 \\
+            2ª opção de entrada & A Pé & 45,5 \\
+            Opção ideal & Ônibus Circular (020) & 57,6 \\
+            Fator da opção ideal & Tempo de Deslocamento & 48,5 \\
+            1ª opção interna & A Pé & 90,9 \\
+            Opção interna ideal & A Pé & 54,5 \\
+            Fator da opção interna ideal & Tempo de Deslocamento & 54,5 \\
+            1ª opção de saída & Ônibus Circular (020) & 39,4 \\
+            \bottomrule
+            \end{tabular*}
+    \end{table}
+
+    No formulário, é evidente que, além da investigação das respostas modais para cada uma das variáveis, é possível extrair mais informações sobre outras respostas, que podem não ter sido tão frequentes, mas tabém são relevantes.
+
+    Diante disso, montam-se as tabelas referentes às respostas do formulário, para entender a frequência de cada uma. Abaixo, será possível ver o comportamento geral de respostas para cada uma das perguntas do formulário.
+
+    \begin{table}[H]
+        \centering
+        \caption{Distribuição por faixa etária}
+        \label{tab:faixa_etaria}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Faixa etária & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Abaixo de 18 anos & 0 & 0,0 & 0,0 \\
+            18 a 21 anos & 22 & 73,3 & 73,3 \\
+            22 a 25 anos & 6 & 20,0 & 93,3 \\
+            26 a 30 anos & 2 & 6,7 & 100,0 \\
+            Acima de 30 anos & 0 & 0,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Distribuição por gênero}
+        \label{tab:genero}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Gênero & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Masculino & 23 & 69,7 & 69,7 \\
+            Feminino & 10 & 30,3 & 100,0 \\
+            Não binário & 0 & 0,0 & 100,0 \\
+            Prefiro não informar & 0 & 0,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Distribuição por renda}
+        \label{tab:renda_curta}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Renda & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Até 1 SM & 12 & 36,4 & 36,4 \\
+            De 1 a 3 SM & 11 & 33,3 & 69,7 \\
+            De 3 a 5 SM & 1 & 3,0 & 72,7 \\
+            De 5 a 10 SM & 3 & 9,1 & 81,8 \\
+            10 SM ou mais & 1 & 3,0 & 84,8 \\
+            Prefiro não informar & 5 & 15,2 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Distribuição de dias por semana no Campus}
+        \label{tab:dias_no_campus_na_semana}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Dias por Semana no Campus & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            1 & 0 & 0,0 & 0,0 \\
+            2 & 2 & 6,1 & 6,1 \\
+            3 & 0 & 0,0 & 6,1 \\
+            4 & 2 & 6,1 & 12,2 \\
+            5 & 29 & 87,9 & 100,0 \\
+            6 & 0 & 0,0 & 100,0 \\
+            7 & 0 & 0,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Distribuição de horas por semana no Campus}
+        \label{tab:horas_no_campus_na_semana}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Horas por Semana no Campus & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Abaixo de 10 horas & 6 & 18,2 & 18,2 \\
+            10 a 20 horas & 6 & 18,2 & 36,4 \\
+            20 a 30 horas & 7 & 21,2 & 57,6 \\
+            30 a 40 horas & 11 & 33,3 & 90,9 \\
+            40 a 50 horas & 2 & 6,1 & 97,0 \\
+            50 horas ou mais & 1 & 3,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Distribuição de horário de chagada}
+        \label{tab:chegada}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Horário de Chegada & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Até 7h & 2 & 6,1 & 6,1 \\
+            7h01 às 9h00 & 30 & 90,9 & 97,0 \\
+            9h01 às 12h00 & 1 & 3,0 & 100,0 \\
+            12h01 às 15h00 & 0 & 0,0 & 100,0 \\
+            15h01 às 17h00 & 0 & 0,0 & 100,0 \\
+            Após 17h & 0 & 0,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Distribuição de horário de partida}
+            \label{tab:partida}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Horário de Partida & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            10h às 12h & 2 & 7,4 & 7,4 \\
+            12h01 às 14h00 & 6 & 22,2 & 29,6 \\
+            14h01 às 16h00 & 3 & 11,1 & 40,7 \\
+            16h01 às 18h00 & 16 & 59,3 & 100,0 \\
+            18h01 às 20h & 0 & 0,0 & 100,0 \\
+            Após 20h & 0 & 0,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Primeira opção de entrada}
+            \label{tab:primeira_curta}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Primeira Opção Entrada & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Veículo motorizado & 5 & 15,2 & 15,2 \\
+            Veículo não motorizado & 0 & 0,0 & 15,2 \\
+            Aplicativo & 0 & 0,0 & 15,2 \\
+            Ônibus circular (020) & 12 & 36,4 & 51,6 \\
+            Bicicleta pública & 0 & 0,0 & 51,6 \\
+            A pé & 15 & 45,5 & 97,1 \\
+            NDA & 1 & 3,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Distribuição de segunda opção de entrada}
+            \label{tab:segunda_curta}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Segunda Opção Entrada & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Veículo motorizado & 1 & 3,0 & 3,0 \\
+            Veículo não motorizado & 0 & 0,0 & 3,0 \\
+            Aplicativo & 2 & 6,1 & 9,1 \\
+            Ônibus circular (020) & 10 & 30,3 & 39,4 \\
+            Bicicleta pública & 1 & 3,0 & 42,4 \\
+            A pé & 15 & 45,5 & 87,9 \\
+            NDA & 4 & 12,1 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Transporte ideal de entrada}
+            \label{tab:entrada_ideal}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Entrada Ideal & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Ônibus Circular (020) & 19 & 57,6 & 57,6 \\
+            Bicicleta Pública & 7 & 21,2 & 78,8 \\
+            A Pé & 7 & 21,2 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Fatores de escolha (entrada)}
+            \label{tab:entrada_fatores}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Fatores Entrada & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Tempo de Deslocamento & 16 & 48,5 & 48,5 \\
+            Conforto & 15 & 45,5 & 94,0 \\
+            Segurança & 2 & 6,1 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Fatores de escolha (entrada)}
+            \label{tab:entrada_fatores}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Fatores Entrada & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Tempo de Deslocamento & 16 & 48,5 & 48,5 \\
+            Conforto & 15 & 45,5 & 94,0 \\
+            Segurança & 2 & 6,1 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Avaliação do tempo de deslocamento (entrada)}
+            \label{tab:entrada_aval_tempo}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Avaliação do Tempo de Deslocamento & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Muito Insatisfeito & 2 & 6,1 & 6,1 \\
+            Insatisfeito & 5 & 15,2 & 21,3 \\
+            Neutro & 10 & 30,3 & 51,6 \\
+            Satisfeito & 10 & 30,3 & 81,9 \\
+            Muito Satisfeito & 6 & 18,2 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Avaliação do conforto (entrada)}
+            \label{tab:entrada_aval_conforto}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Avaliação do Conforto & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Muito Insatisfeito & 3 & 9,1 & 9,1 \\
+            Insatisfeito & 9 & 27,3 & 36,4 \\
+            Neutro & 7 & 21,2 & 57,6 \\
+            Satisfeito & 10 & 30,3 & 87,9 \\
+            Muito Satisfeito & 4 & 12,1 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Avaliação do segurança (entrada)}
+            \label{tab:entrada_aval_seguranca}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Avaliação da Segurança & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Muito Insatisfeito & 4 & 12,1 & 12,1 \\
+            Insatisfeito & 4 & 12,1 & 24,2 \\
+            Neutro & 11 & 33,3 & 57,5 \\
+            Satisfeito & 9 & 27,3 & 84,8 \\
+            Muito Satisfeito & 5 & 15,2 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+                \centering
+                \caption{Primeira opção interno}
+                \label{tab:interno_primeira_opcao}
+                \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+                \toprule
+                Primeira Opção Interna & Frequência & Frequência (\%) & Acumulada (\%) \\
+                \midrule
+                Ônibus Circular (020) & 2 & 6,2 & 6,2 \\
+                Bicicleta Pública & 0 & 0,0 & 6,2 \\
+                A Pé & 30 & 93,8 & 100,0 \\
+                \bottomrule
+                \end{tabular*}
+            \end{table}
+
+            \begin{table}[H]
+            \centering
+            \caption{Transporte ideal interno}
+            \label{tab:interno_ideal}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Ideal Interno & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Ônibus Circular (020) & 11 & 33,3 & 33,3 \\
+            Bicicleta Pública & 4 & 12,1 & 45,4 \\
+            A Pé & 18 & 54,5 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Fatores de escolha (interno)}
+            \label{tab:interno_fator}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Fatores Interno & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Tempo de Deslocamento & 18 & 54,5 & 54,5 \\
+            Conforto & 14 & 42,4 & 96,9 \\
+            Segurança & 1 & 3,0 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Avaliação do tempo de deslocamento (interno)}
+            \label{tab:interno_aval_tempo}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Avaliação do Tempo & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Muito Insatisfeito & 2 & 6,1 & 6,1 \\
+            Insatisfeito & 3 & 9,1 & 15,2 \\
+            Neutro & 10 & 30,3 & 45,5 \\
+            Satisfeito & 14 & 42,4 & 87,9 \\
+            Muito Satisfeito & 4 & 12,1 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Avaliação do conforto (interno)}
+            \label{tab:interno_aval_conforto}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Avaliação do Conforto & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Muito Insatisfeito & 4 & 12,1 & 12,1 \\
+            Insatisfeito & 6 & 18,2 & 30,3 \\
+            Neutro & 7 & 21,2 & 51,5 \\
+            Satisfeito & 13 & 39,4 & 90,9 \\
+            Muito Satisfeito & 3 & 9,1 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Avaliação da segurança (interno)}
+            \label{tab:interno_aval_seguranca}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Avaliação da Segurança & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Muito Insatisfeito & 3 & 9,1 & 9,1 \\
+            Insatisfeito & 4 & 12,1 & 21,2 \\
+            Neutro & 10 & 30,3 & 51,5 \\
+            Satisfeito & 10 & 30,3 & 81,8 \\
+            Muito Satisfeito & 6 & 18,2 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption{Primeira opção de saída}
+            \label{tab:uspo_curta}
+            \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+            \toprule
+            Primeira Opção Saída & Frequência & Frequência (\%) & Acumulada (\%) \\
+            \midrule
+            Veículo motorizado & 6 & 18,2 & 18,2 \\
+            Veículo não motorizado & 0 & 0,0 & 18,2 \\
+            Aplicativo & 0 & 0,0 & 18,2 \\
+            Ônibus circular (020) & 13 & 39,4 & 57,6 \\
+            Bicicleta pública & 0 & 0,0 & 57,6 \\
+            A pé & 12 & 36,4 & 94,0 \\
+            NDA & 2 & 6,1 & 100,0 \\
+            \bottomrule
+            \end{tabular*}
+        \end{table}
 
 \subsection{Investigação dos Dados}
 
+As estatístivas descritivas, como denotadas na subseção anterior, podem mostrar indícios de possíveis análises relevantes que podem ser feitas a partir dos dados que foram coletados, embasando a metodologia construída ao longo do trabalho. Uma análise de base, que foi pensada inicialmente e pôde embasar algumas outras percepções realizadas, foi o cruzamento entre a quantidade de horas que os alunos permanecem no Campus por semana e o tipo de transporte modal de cada uma dessas faixas.
+
+Esse cruzamento possibilitou a formação de algumas tabelas que foram montadas para entender se havia algum tipo de padrão a ser analisado, como visto abaixo.
+
+    \begin{table}[H]
+        \centering
+        \caption{Horas no campus \textit{vs.} Primeira opção entrada}
+        \label{tab:22-mep}
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+        \toprule
+        Horas no campus por semana & Primeira Opção Entrada & Freq. rel. (\%) & Frequência Absoluta \\
+        \midrule
+        Abaixo de 10 horas & A Pé & 66,7 & 6 \\
+        10 a 20 horas & Ônibus Circular (020) & 66,7 & 6 \\
+        20 a 30 horas & A Pé / Ônibus Circular (020) & 42,9 & 7 \\
+        30 a 40 horas & A Pé & 36,4 & 11 \\
+        40 a 50 horas & A Pé / Ônibus Circular (020) & 50,0 & 2 \\
+        50 horas ou mais & A Pé & 100,0 & 1 \\
+        \bottomrule
+        \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Horas no campus \textit{vs.} Opção entrada ideal}
+        \label{tab:23-mei}
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+        \toprule
+        Horas no campus por semana & Opção Entrada Ideal & Freq. rel. (\%) & Frequência Absoluta \\
+        \midrule
+        Abaixo de 10 horas & Ônibus Circular (020) & 50,0 & 6 \\
+        10 a 20 horas & Ônibus Circular (020) & 66,7 & 6 \\
+        20 a 30 horas & Ônibus Circular (020) & 42,9 & 7 \\
+        30 a 40 horas & Ônibus Circular (020) & 54,5 & 11 \\
+        40 a 50 horas & Ônibus Circular (020) & 100,0 & 2 \\
+        50 horas ou mais & Ônibus Circular (020) & 100,0 & 1 \\
+        \bottomrule
+        \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Horas no campus \textit{vs.} Primeira opção interno}
+        \label{tab:24-mip}
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+        \toprule
+        Horas no campus por semana & Primeira Opção Interno & Freq. rel. (\%) & Frequência Absoluta \\
+        \midrule
+        Abaixo de 10 horas & A Pé & 100,0 & 6 \\
+        10 a 20 horas & A Pé & 83,3 & 6 \\
+        20 a 30 horas & A Pé & 100,0 & 7 \\
+        30 a 40 horas & A Pé & 81,8 & 11 \\
+        40 a 50 horas & A Pé & 100,0 & 2 \\
+        50 horas ou mais & A Pé & 100,0 & 1 \\
+        \bottomrule
+        \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Horas no campus \textit{vs.} Opção interno ideal}
+        \label{tab:25-mii}
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+        \toprule
+        Horas no campus por semana & Opção Interno Ideal & Freq. rel. (\%) & Frequência Absoluta \\
+        \midrule
+        Abaixo de 10 horas & A Pé & 66,7 & 6 \\
+        10 a 20 horas & A Pé & 66,7 & 6 \\
+        20 a 30 horas & A Pé & 57,1 & 7 \\
+        30 a 40 horas & Ônibus Circular (020) & 45,5 & 11 \\
+        40 a 50 horas & A Pé & 100,0 & 2 \\
+        50 horas ou mais & Ônibus Circular (020) & 100,0 & 1 \\
+        \bottomrule
+        \end{tabular*}
+    \end{table}
+
+    \begin{table}[H]
+        \centering
+        \caption{Horas no campus \textit{vs.} Primeira opção saída}
+        \label{tab:26-msp}
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll}
+        \toprule
+        Horas no campus por semana & Primeira Opção Saída & Freq. rel. (\%) & Frequência Absoluta \\
+        \midrule
+        Abaixo de 10 horas & A Pé & 50,0 & 6 \\
+        10 a 20 horas & Ônibus Circular (020) & 66,7 & 6 \\
+        20 a 30 horas & Ônibus Circular (020) & 42,9 & 7 \\
+        30 a 40 horas & A Pé & 36,4 & 11 \\
+        40 a 50 horas & A Pé / Ônibus Circular (020) & 50,0 & 2 \\
+        50 horas ou mais & A Pé & 100,0 & 1 \\
+        \bottomrule
+        \end{tabular*}
+    \end{table}
+
+\subsection{Análise Gráfica}
+
 \subsection{Discussão}
+
+Agora, com base no que foi exposto nas seções anteriores, é possível trazer algumas discussões relevantes relacionadas aos dados obtidos via formulário. Embora seja muito relevante afirmar que \textbf{não se pode trazer nenhum tipo de inferência} com base nos dados crus observados, eles trazem informações relevantes sobre a percepção dos meios de transporte na turma de Técnicas de Pesquisa em Estatística.
+
+Como exposto na tabela~\ref{tab:perfil_convivencia}, pode-se notar que, no geral, os alunos da turma comparecem ao Campus do Pici todos os dias úteis da semana. Entrentanto, quando se fala do horário de permanência, vê-se que os alunos permanecem, mais frequentemente, entre 30 a 40 horas semanais. Contudo, é relevante expor que, apesar de ser a faixa modal, a frequência relativa dessa faixa é, somente, de 33,3\%. Outras faixas relevantes de horários a serem levadas em consideração são abaixo de 10 horas, entre 10 a 20 horas e entre 20 a 30 horas, com 18,2\%, 18,2\% e 21,2\% de frequência relativa cada.
+
+Outra percepção é sobre os horário de entrada e saída, sendo denotados nas tabelas~\ref{tab:chegada} e \ref{tab:partida}. Enquanto os alunos chegam de forma esmagadora entre 7h01 às 9h (90,9\%), o horário de saída tem maior diversidade, com a faixa modal sendo a de 16h01 às 18h (59,3\%), com a faixa de 12h01 às 14h também sendo relevante, sendo mencionada em 22,2\% das vezes.
+
+Outrossim, é importante mencionar que, em relação ao perfil de deslocamento, é perceptível que a maioria dos alunos da turma respondeu que sua primeira opção de deslocamento é a pé, tanto da entrada até o centro acadêmico (45,5\%), como interno (90,9\%). Esses números mudam em um cenário ideal, sendo a opção para transporte de entrada mais mencionada o ônibus circular (020), com 57,6\% de frequência relativa. Já no deslocamente interno, a resposta modal continua sendo o transporte a pé, mas com redução para 54,4\% de frequência, com o ônibus circular crescendo para 33,3\% de menções. Em ambos os casos, os fatores de escolha para o cenário ideal mais mencionados foram o tempo de deslocamento e o conforto, ambos com proporções semelhantes e somando mais de 90\% das menções. Levando em conta que o horário de circulação do ônibus pode não ser tão frequente, com uma maior lotação, \textbf{apesar de não se poder inferir nenhum tipo de correlação}, pode-se utilizar essa informação para que, em análises futuras e mais profundas, investigar se existe alguma ligação entre o pouco conforto e a circulação limitada do ônibus e a opção marjoritária pelo deslocamento a pé.
+
+Essa visualização também levou à análise entre as respostas mais frequências de deslocamento em cada faixa de permanência no Pici. As tabelas~\ref{tab:22-mep} a \ref{tab:26-msp} demonstram de forma mais aberta algumas coisas observadas anteriormente.
+
+Por exemplo, no caso do transporte de entrada até o centro acadêmico (tabelas~\ref{tab:22-mep}), percebe-se que o transporte a pé é, de fato, o mais mencionado, em conjunto, em algumas faixas horárias, com o ônibus circular. A única exceção fica para a faixa de 10 a 20 horas, a qual possui o ônibus circular como o mais mencionado. Esse cenário muda completamente para o caso da opção ideal, via tabela \ref{tab:23-mei}, sendo possível observar que, com efeito, o ônibus circular é o transporte mais fortemente mencionado para quaisquer faixas, apesar de não representar uma fatia tão grande para a faixa de 20 a 30 horas (42,9\%)
+
+Ademais, no que diz respeito ao transporte interno, a maior parte dos alunos da turma se locomovem a pé, todas as faixar com uma frequência maior que 80\% das respostas. De novo, analogamente ao que acontece no caso anterior, mesmo que mais comumente a opção de deslocamento se mantenha como a pé, a proporção diminui bastante, e o ônibus circular (020) até passa a ser o mais mencionado na faixa entre 30 a 40 horas, embora seja uma proporção de 45,5\%. Em conjunto com o visto anteriormente, isso pode indicar a necessidade de uma análise mais profunda da relação entre o conforto e o tempo de deslocamento e a escolha do meio de transporte.
