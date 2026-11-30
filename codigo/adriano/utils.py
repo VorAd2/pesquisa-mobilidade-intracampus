@@ -76,9 +76,9 @@ def exportar_tabela_slide(df_tabela, titulo, prefixo_arquivo):
 
 def gerar_grafico(pct_tab, abs_tab, titulo, prefixo_arquivo):
   cores = {
-      "Insatisfeito": plt.cm.Set2(1),
-      "Neutro": plt.cm.Set2(2),
-      "Satisfeito": plt.cm.Set2(0),
+    "Insatisfeito": plt.cm.Set2(1),
+    "Neutro": plt.cm.Set2(2),
+    "Satisfeito": plt.cm.Set2(0),  
   }
   categorias_isg = ["Insatisfeito", "Neutro", "Satisfeito"]
 
