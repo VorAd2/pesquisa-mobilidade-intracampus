@@ -12,17 +12,49 @@ no período de coleta dos dados.
 A captação das observações aconteceu de maneira remota
 via aplicação de questionário Google Forms, o qual foi divulgado
 em grupos de WhatsApp e enviado por e-mail aos estudantes.
-Foram obtidas X respostas dos 49 discentes-alvo, todas válidas para
+Foram obtidas 33 respostas dos 49 discentes-alvo, todas válidas para
 a análise descritiva.
 
 
 \subsection{Descrição Geral do Conjunto de Dados}
-O conjunto de dados é originalmente composto por X observações e 21 variáveis
+O conjunto de dados é originalmente composto por 33 observações e 21 variáveis
 unidimensionais, das quais 20 são qualitativas e 1, quantitativa.
-Para uma visualização completa das variáveis primitivas da coleta, é recomendado
+Para uma visualização completa dos itens primitivos da coleta, é recomendado
 consultar o questionário presente em \parencite{repo_projeto2026}.
 
-Algumas das principais variáveis analisadas no trabalho são apresentadas na Tabela X.
+Algumas das principais variáveis analisadas no trabalho são apresentadas na \autoref{tab:variaveis_pesquisa}.
+
+\begin{table}[H]
+    \centering
+    \caption{Principais variáveis analisadas na pesquisa}
+    \label{tab:variaveis_pesquisa}
+    \footnotesize
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabularx}{\textwidth}{@{}
+            >{\raggedright\arraybackslash\hsize=0.75\hsize}X
+            >{\raggedright\arraybackslash\hsize=0.75\hsize}X
+            >{\raggedright\arraybackslash\hsize=1.50\hsize}X
+            @{}}
+        \toprule
+        \textbf{Variável}                        & \textbf{Tipo}       & \textbf{Descrição}                                                                                                                                                                      \\ \midrule
+
+        Primeira opção de deslocamento (entrada) & Qualitativa Nominal & Modalidade de locomoção circular predominantemente utilizada pelo discente para ir da sua entrada até sua unidade acadêmica.                                                            \\ \addlinespace
+
+        Horas semanais no campus                 & Qualitativa Ordinal & Faixa de carga horária semanal média de permanência do estudante no Campus do Pici.                                                                                                     \\ \addlinespace
+
+        Gênero                                   & Qualitativa Nominal & Identidade de gênero autodeclarada pelo discente.                                                                                                                                       \\ \addlinespace
+
+        Satisfação por atributo (Likert)         & Qualitativa Ordinal & Avaliação em escala de 5 pontos (\textit{Muito Insatisfeito} a \textit{Muito Satisfeito}) para tempo, conforto e segurança nos deslocamentos de entrada/unidade e de locomoção interna. \\ \addlinespace
+
+        Índice de Satisfação Geral (ISG)         & Qualitativa Ordinal & Indicador sintético derivado da soma dos escores Likert (0 a 12), categorizado em \textit{Insatisfeito}, \textit{Neutro} e \textit{Satisfeito}.                                         \\ \bottomrule
+    \end{tabularx}
+
+    \vspace{0.2cm}
+    \begin{flushleft}
+        \footnotesize\textbf{Fonte:} Elaborado pelos autores.
+    \end{flushleft}
+\end{table}
+
 
 \subsection{Ferramentas Utilizadas}
 No que diz respeito à etapa de coleta, além dos já mencionados instrumentos de
