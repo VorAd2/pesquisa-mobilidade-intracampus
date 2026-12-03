@@ -2,7 +2,7 @@
 
 Este repositório reúne os materiais da pesquisa estatística realizada pela equipe como critério de aprovação na disciplina **Técnicas de Pesquisa em Estatística em 2026.2**. O projeto se baseia no planejamento e na execução de um trabalho estatístico exploratório de tema livre, indo desde a coleta dos dados até a apresentação dos resultados. Neste caso, buscou-se investigar variáveis relacionadas ao deslocamento circular e à aderência à mobilidade gratuita, dentro do Campus do Pici, dos alunos do polo universitário.
 
-**Relatório Estatístico:** [relatorio.pdf]()
+**Relatório Estatístico:** [relatorio.pdf](relatorio/relatorio.pdf)
 
 **Questionário:** [questionario.pdf](questionario/forms/questionario.pdf)
 
