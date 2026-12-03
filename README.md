@@ -6,6 +6,8 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 
 **Questionário:** [questionario.pdf](questionario/forms/questionario.pdf)
 
+<br>
+
 <div align="center">
 
 [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
