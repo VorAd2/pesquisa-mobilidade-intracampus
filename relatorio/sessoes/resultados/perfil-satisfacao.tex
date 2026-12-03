@@ -1,0 +1,144 @@
+
+\newcommand{\figperfil}[5]{%
+    \subsubsection{#1}
+
+    #2
+
+    \begin{figure}[H]
+        \centering
+        \caption{#4}
+        \label{#5}
+        \includegraphics[width=0.85\textwidth]{figuras/#3}
+
+        \vspace{0.2cm}
+        {\footnotesize Fonte: Elaboração própria.}
+    \end{figure}
+}
+
+% Coluna de texto alinhada à esquerda (precisa do pacote array)
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+% ===================== PERFIL =====================
+
+\figperfil{Gênero}{%
+O gênero é a variável que mais separa os grupos. Entre os insatisfeitos, 64\% são do gênero feminino (7 de 11 pessoas), enquanto nos grupos neutro e satisfeito o feminino representa apenas 14\% e 12\% (1 pessoa no grupo satisfeito). Os grupos neutro e satisfeito são compostos majoritariamente por homens (86\% e 88\%). Isso sugere que a insatisfação com o deslocamento é mais frequente entre as mulheres da amostra, o que pode estar ligado a conforto e segurança no trajeto. Como o grupo é pequeno, isso deve ser tratado como indício, não como conclusão.%
+}{genero_por_grupo_de_satisfacao.png}{Gênero por grupo de satisfação}{fig:genero-grupo}
+
+\figperfil{Faixa etária}{%
+Os insatisfeitos são os mais jovens: 73\% têm de 18 a 21 anos e os outros 27\% têm de 22 a 25 anos, sem ninguém acima de 25. No grupo neutro, 71\% têm de 18 a 21 anos, 21\% de 22 a 25 e uma pequena parcela tem mais de 30. O grupo satisfeito é o mais diverso e o mais velho: 50\% têm de 18 a 21 anos e os outros 50\% se dividem igualmente entre 26 a 30 anos e acima de 30 anos (2 pessoas em cada). Em resumo, a satisfação tende a crescer com a idade, embora o grupo satisfeito tenha só 8 pessoas.%
+}{faixa_etaria_por_grupo_satisfacao.png}{Faixa etária por grupo de satisfação}{fig:faixa-grupo}
+
+\figperfil{Dias no campus por semana}{%
+A frequência semanal praticamente não diferencia os grupos: a grande maioria vai ao campus 5 dias por semana (91\% dos insatisfeitos, 93\% dos neutros e 75\% dos satisfeitos). A diferença está nos satisfeitos, que são o único grupo com parcelas relevantes que vão 2 ou 4 dias (uma pessoa em cada). Assim, quem vai menos ao campus aparece apenas entre os satisfeitos, o que pode indicar que uma exposição menor ao trajeto ajuda na satisfação.%
+}{dias_no_campus_por_semana_por_grupo_de_satisfacao.png}{Dias no campus por semana por grupo de satisfação}{fig:dias-grupo}
+
+\figperfil{Horas no campus por semana}{%
+Em todos os grupos, a faixa de 30 a 40 horas semanais é a mais comum (27\% dos insatisfeitos, 36\% dos neutros e 38\% dos satisfeitos), embora entre os insatisfeitos ela empate com a faixa de 10 a 20 horas. Os satisfeitos concentram a menor carga: 25\% ficam menos de 10 horas por semana e ninguém passa de 40 horas. Entre os insatisfeitos aparecem as faixas mais altas, com 9\% de 40 a 50 horas e 9\% em outras categorias, além de 27\% na faixa de 10 a 20 horas. De modo geral, as diferenças são pequenas, mas quem passa menos tempo no campus tende a estar mais satisfeito.%
+}{horas_no_campus_por_semana_por_grupo_de_satisfacao.png}{Horas no campus por semana por grupo de satisfação}{fig:horas-grupo}
+
+\figperfil{Horário de chegada}{%
+O horário de chegada é muito parecido entre os grupos: a faixa de 7h01 às 9h00 domina em todos (82\% dos insatisfeitos, 93\% dos neutros e 100\% dos satisfeitos). Os únicos que chegam depois das 9h (9\%) estão entre os insatisfeitos, e há uma pequena parcela que chega antes das 7h nos grupos insatisfeito (9\%) e neutro. Como todos os satisfeitos chegam no mesmo horário, o horário de chegada ajuda pouco a explicar as diferenças de satisfação.%
+}{horario_de_chegada_por_grupo_satisfacao.png}{Horário de chegada por grupo de satisfação}{fig:chegada-grupo}
+
+\figperfil{Horário de saída}{%
+O horário de saída mais comum é de 16h01 às 18h00 em todos os grupos (36\% dos insatisfeitos, 57\% dos neutros e 50\% dos satisfeitos). A principal diferença está na saída no começo da tarde: 27\% dos insatisfeitos saem entre 12h01 e 14h00, contra 21\% dos neutros e nenhum dos satisfeitos. Os insatisfeitos também têm 27\% saindo entre 18h01 e 20h00, ou seja, concentram saídas nos extremos do dia. Uma hipótese é que a saída em horários de maior calor ou mais tarde da noite piore a experiência do trajeto, o que precisaria ser confirmado com mais dados.%
+}{horario_de_saida_por_grupo_de_satisfacao.png}{Horário de saída por grupo de satisfação}{fig:saida-grupo}
+
+% ===================== COMO SE DESLOCAM =====================
+
+\figperfil{Primeira opção de entrada}{%
+Os grupos usam meios bem diferentes para chegar ao campus. Entre os insatisfeitos, 45\% vão a pé e 55\% de ônibus circular (020), sem nenhum uso de veículo motorizado. No grupo neutro, 64\% vão a pé, 21\% de ônibus e 14\% de veículo motorizado. Já no grupo satisfeito só 12\% vão a pé (1 pessoa), enquanto 38\% usam o ônibus circular e 38\% usam veículo pessoal motorizado. Ou seja, os satisfeitos usam mais o carro ou a moto, e os insatisfeitos dependem do ônibus e da caminhada.%
+}{primeira_opcao_de_entrada_por_grupo_satisfacao.png}{Primeira opção de entrada por grupo de satisfação}{fig:entrada-grupo}
+
+\figperfil{Primeira opção de deslocamento interno}{%
+Dentro do campus, o deslocamento é quase todo a pé em qualquer grupo: 91\% dos insatisfeitos, 93\% dos neutros e 88\% dos satisfeitos. As outras opções aparecem de forma pontual (ônibus circular entre insatisfeitos e satisfeitos, veículo motorizado entre neutros). Por isso, o meio usado no deslocamento interno não explica a diferença de satisfação entre os grupos.%
+}{primeira_opcao_interna_por_grupo_de_satisfacao.png}{Primeira opção de deslocamento interno por grupo de satisfação}{fig:interna-grupo}
+
+% ===================== CENÁRIO IDEAL =====================
+
+\figperfil{Opção ideal de deslocamento (trajeto externo)}{%
+No cenário ideal, o ônibus circular (020) é a preferência mais citada, principalmente entre os insatisfeitos (82\%), que só têm a caminhada como alternativa (18\%) e nenhuma menção à bicicleta pública. No grupo satisfeito, 62\% preferem o ônibus e 38\% a bicicleta pública. O grupo neutro é o mais dividido: 36\% ônibus, 36\% a pé e 29\% bicicleta pública. Em resumo, os insatisfeitos querem melhorar o transporte coletivo, enquanto a bicicleta pública atrai neutros e satisfeitos.%
+}{opcao_ideal_por_grupo_de_satisfacao.png}{Opção ideal de deslocamento por grupo de satisfação}{fig:ideal-grupo}
+
+\figperfil{Fator da opção ideal (trajeto externo)}{%
+O que mais pesa na escolha da opção ideal muda conforme o grupo. Para os insatisfeitos, o conforto é o principal fator (55\%), seguido do tempo de deslocamento (36\%) e da segurança (9\%). Para os neutros, o tempo é o mais importante (57\%), seguido do conforto (36\%) e de uma pequena parcela de segurança. Os satisfeitos dividem-se igualmente entre tempo e conforto (50\% cada). Assim, o conforto é o ponto que mais separa os insatisfeitos dos demais, o que combina com a queixa sobre o conforto do trajeto externo.%
+}{fator_de_opcao_ideal_por_grupo_de_satisfacao.png}{Fator da opção ideal por grupo de satisfação}{fig:fator-ideal-grupo}
+
+\figperfil{Opção ideal de deslocamento interno}{%
+Para o deslocamento interno, a opção ideal mais citada é a pé nos três grupos (55\% dos insatisfeitos, 50\% dos neutros e 62\% dos satisfeitos), o que mostra que a caminhada continua sendo a preferência dentro do campus. O ônibus circular vem em segundo (45\% dos insatisfeitos, 29\% dos neutros e 25\% dos satisfeitos). A bicicleta pública só aparece entre neutros (21\%) e satisfeitos (12\%). Os insatisfeitos são o grupo que mais deseja o ônibus circular dentro do campus.%
+}{opcao_interna_ideal_por_grupo_de_satisfacao.png}{Opção ideal de deslocamento interno por grupo de satisfação}{fig:interna-ideal-grupo}
+
+\figperfil{Fator da opção interna ideal}{%
+No deslocamento interno, o tempo de deslocamento é o fator mais citado em todos os grupos (55\% dos insatisfeitos, 57\% dos neutros e 50\% dos satisfeitos), seguido do conforto (36\%, 43\% e 50\%). A segurança só aparece entre os insatisfeitos (9\%). As diferenças entre os grupos são pequenas, o que mostra que, dentro do campus, a preocupação principal é chegar rápido ao destino.%
+}{fator_da_opcao_interna_ideal_por_grupo_de_satisfacao.png}{Fator da opção interna ideal por grupo de satisfação}{fig:fator-interna-grupo}
+
+% ===================== TABELA: MODA GERAL =====================
+
+\subsubsection{Resposta mais comum em cada variável}
+
+O perfil típico da amostra (33 respondentes) é o de uma pessoa do gênero masculino (69,7\%), com 18 a 21 anos (66,7\%), que vai ao campus 5 dias por semana (87,9\%), chega entre 7h01 e 9h00 (90,9\%) e sai entre 16h01 e 18h00 (48,5\%). Dentro do campus, a caminhada domina o deslocamento (90,9\%) e também é a preferência no cenário ideal interno (54,5\%). No trajeto externo, porém, a primeira opção de entrada é a pé (45,5\%), enquanto a opção ideal é o ônibus circular (57,6\%), que também é a primeira opção de saída (39,4\%). Isso indica uma diferença entre o meio usado e o desejado, o que sugere demanda por um transporte coletivo melhor. O tempo de deslocamento é o fator mais citado na opção ideal, tanto externa (48,5\%) quanto interna (54,5\%). Vale lembrar que a moda é só a resposta mais frequente: em várias variáveis ela fica abaixo de 50\% (horas no campus, horário de saída e opções de entrada e saída), então não representa a maioria.
+
+\begin{table}[H]
+    \centering
+    \caption{Resposta mais comum (moda) de cada variável categórica}
+    \label{tab:moda-geral}
+    \begin{tabular}{llc}
+        \hline
+        Variável & Resposta mais comum & \% da amostra \\
+        \hline
+        Faixa etária & 18 a 21 anos & 66,7 \\
+        Dias no campus por semana & 5 & 87,9 \\
+        Horas no campus por semana & 30 a 40 horas & 33,3 \\
+        Horário de chegada & 7h01 às 9h00 & 90,9 \\
+        Horário de saída & 16h01 às 18h00 & 48,5 \\
+        Gênero & Masculino & 69,7 \\
+        1ª opção de entrada & A pé & 45,5 \\
+        2ª opção de entrada & A pé & 45,5 \\
+        Opção ideal & Ônibus Circular (020) & 57,6 \\
+        Fator da opção ideal & Tempo de deslocamento & 48,5 \\
+        1ª opção interna & A pé & 90,9 \\
+        Opção interna ideal & A pé & 54,5 \\
+        Fator da opção interna ideal & Tempo de deslocamento & 54,5 \\
+        1ª opção de saída & Ônibus Circular (020) & 39,4 \\
+        \hline
+    \end{tabular}
+
+    \vspace{0.2cm}
+    {\footnotesize Fonte: Elaboração própria.}
+\end{table}
+
+% ===================== TABELA: MODA POR GRUPO =====================
+
+\subsubsection{Resposta mais comum em cada grupo de satisfação}
+
+Seis variáveis têm a mesma resposta mais comum nos três grupos: faixa etária (18 a 21 anos), dias no campus (5), horário de chegada (7h01 às 9h00), horário de saída (16h01 às 18h00), meio usado no deslocamento interno (a pé) e opção interna ideal (a pé). Portanto, elas ajudam pouco a explicar a satisfação. As diferenças aparecem em outras variáveis. O gênero é a mais marcante: o grupo insatisfeito é majoritariamente feminino (64\%), enquanto nos grupos neutro e satisfeito predomina o masculino (86\% e 88\%). Quanto ao tempo no campus, os neutros e satisfeitos passam de 30 a 40 horas por semana, e entre os insatisfeitos a faixa mais frequente é de 10 a 20 horas, empatada com a de 30 a 40 horas. No trajeto de entrada, os insatisfeitos dependem do ônibus (55\%) e os neutros vão a pé (64\%), enquanto entre os satisfeitos o ônibus empata com o veículo pessoal motorizado (38\% cada). Por fim, o fator mais importante na opção ideal é o conforto para os insatisfeitos (55\%) e o tempo de deslocamento para neutros e satisfeitos (57\% e 50\%).
+
+\begin{table}[H]
+    \centering
+    \caption{Resposta mais comum (moda) de cada variável por grupo de satisfação}
+    \label{tab:moda-grupos}
+    \footnotesize
+    \begin{tabular}{L{3.3cm}L{3.5cm}L{3.5cm}L{3.5cm}}
+        \hline
+        Variável & Insatisfeito (n=11) & Neutro (n=14) & Satisfeito (n=8) \\
+        \hline
+        Faixa etária & 18 a 21 anos (73\%) & 18 a 21 anos (71\%) & 18 a 21 anos (50\%) \\
+        Gênero & Feminino (64\%) & Masculino (86\%) & Masculino (88\%) \\
+        Dias no campus por semana & 5 (91\%) & 5 (93\%) & 5 (75\%) \\
+        Horas no campus por semana & 10 a 20 horas (27\%)\textsuperscript{a} & 30 a 40 horas (36\%) & 30 a 40 horas (38\%) \\
+        Horário de chegada & 7h01 às 9h00 (82\%) & 7h01 às 9h00 (93\%) & 7h01 às 9h00 (100\%) \\
+        Horário de saída & 16h01 às 18h00 (36\%) & 16h01 às 18h00 (57\%) & 16h01 às 18h00 (50\%) \\
+        1ª opção de entrada & Ônibus Circular (020) (55\%) & A pé (64\%) & Ônibus Circular (020) (38\%)\textsuperscript{b} \\
+        Opção ideal & Ônibus Circular (020) (82\%) & Ônibus Circular (020) (36\%)\textsuperscript{c} & Ônibus Circular (020) (62\%) \\
+        Fator da opção ideal & Conforto (55\%) & Tempo de deslocamento (57\%) & Tempo de deslocamento (50\%) \\
+        1ª opção interna & A pé (91\%) & A pé (93\%) & A pé (88\%) \\
+        Opção interna ideal & A pé (55\%) & A pé (50\%) & A pé (62\%) \\
+        \hline
+    \end{tabular}
+
+    \vspace{0.2cm}
+    {\footnotesize \textsuperscript{a} Empate com 30 a 40 horas (27\%).\quad
+    \textsuperscript{b} Empate com veículo pessoal motorizado (38\%).\quad
+    \textsuperscript{c} Empate com a pé (36\%). \\
+    Fonte: Elaboração própria.}
+\end{table}
