@@ -4,6 +4,8 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 
 **Relatório Estatístico:** [relatorio.pdf]()
 
+**Questionário:** [questionario.pdf](questionario/forms/questionario.pdf)
+
 <div align="center">
 
 [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
@@ -16,10 +18,9 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 ---
 
 ## Sumário
-- [Eixos](#eixos-da-análise)
-- [Resultados](#principais-resultados)
-- [Tecnologias](#principais-tecnologias)
-- [Como Executar Notebooks](#como-executar-notebooks)
+- [Eixos da Análise](#eixos-da-análise)
+- [Principais Resultados](#principais-resultados-na-amostra)
+- [Principais Tecnologias](#principais-tecnologias)
 - [Licenças](#licenças)
 
 ---
@@ -33,9 +34,10 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 
 ---
 
-## Principais Resultados
-- **Resultado 1:** Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lobortis fermentum justo eu sollicitudin. Praesent hendrerit pharetra elit eget porta. 
-- **Resultado 2:** Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lobortis fermentum justo eu sollicitudin. Praesent hendrerit pharetra elit eget porta.
+## Principais Resultados na Amostra
+- **Predomínio da caminhada versus preferência pelo ônibus circular:** O deslocamento a pé é a modalidade mais utilizada pelos estudantes tanto nos trajetos internos quanto nos percursos de entrada e saída do Campus do Pici, embora o ônibus circular represente a preferência ideal dos respondentes.
+- **Avaliação crítica de conforto e segurança:** Entre os atributos avaliados na experiência de locomoção, os quesitos de conforto e segurança registraram as piores avaliações individuais.
+- **Disparidade de gênero e peso da segurança na escolha modal:** O público feminino apresentou os menores níveis no Índice de Satisfação Geral (ISG), sobretudo no aspecto de segurança — apontado pelas participantes como o fator mais determinante para a escolha do meio de transporte.
 
 ---
 
@@ -48,10 +50,6 @@ Este repositório reúne os materiais da pesquisa estatística realizada pela eq
 
 ---
 
-## Como Executar Notebooks
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lobortis fermentum justo eu sollicitudin. Praesent hendrerit pharetra elit eget porta. Nunc mattis eu eros nec hendrerit. Proin molestie eu nisi vitae facilisis. Proin nec ultricies arcu. Curabitur leo arcu, tincidunt a aliquam nec, tincidunt vitae sem. Maecenas tempus egestas tincidunt. 
-
----
 ## Licenças
 
 Este repositório adota licenciamento duplo para adequar-se à natureza distinta dos arquivos disponibilizados:
