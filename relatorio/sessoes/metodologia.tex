@@ -40,24 +40,26 @@ Por fim, utilizando o editor Visual Studio Code como ambiente de desenvolvimento
 foram conduzidas por meio de \textit{notebooks} Jupyter e o versionamento do projeto
 se deu através do sistema de gerenciamento Git.
 
-\subsection{Limpeza e Tratamento dos Dados}
+\subsection{Tratamento dos Dados e Construção de Variáveis}
+A príncipio, a base de dados, originalmente exportada em formato tabular bruto a partir da ferramenta de coleta,
+foi submetida a processamentos descentralizados em que cada integrante da equipe trabalhou
+sobre uma cópia local independente do banco. Nesse sentido, em ambiente Python dedicado, cada componente executou a seleção
+de colunas, a padronização de nomenclaturas e a construção de variáveis necessárias aos seus
+respectivos recortes de análise.
 
-% =================================================================================
-% COLOQUEM A LIMPEZA E TRATAMENTO DOS DEMAIS AQUI
-% =================================================================================
+Além disso, como exercício analítico e respondendo a uma necessidade exploratória de investigação,
+criou-se o Índice de Satisfação Geral (ISG), uma variável que passou a sintetizar a
+percepção da amostra, antes fragmentada em três dimensões por cenário de locomoção,
+em categorias ordenadas.
+O ISG foi criado para dois cenários distintos: o trajeto da entrada do campus
+até a unidade acadêmica(ISG\_entrada) e o deslocamento estritamento interno(ISG\_interno).
+Para cada cenário, os cinco níveis da escala Likert avaliada nas dimensões
+``Tempo de Deslocamento'', ``Segurança'' e ``Conforto'' receberam pontuações inteiras de
+0 (Muito Insatisfeito) a 4 (Muito Satisfeito). A soma simples dos três atributos
+gerou um escore bruto variando de 0 a 12 pontos, posteriormente discretizado em
+três categorias ordinais definidas a priori e que configuram o índice: Insatisfeito ([0, 5]), Neutro ([6, 8]) e Satisfeito ([9, 12]).
+Nesse sentido, o ISG permitiu identificar tendências globais de satisfação e construir perfis modais
+que orientam a leitura descritiva dos resultados.
 
-\subsubsection{Tratamento aplicado aos cruzamentos}
-
-Para as análises bidimensionais da Seção~3.2, os dados passaram por um tratamento específico, descrito a seguir. Esse procedimento foi implementado nos notebooks Jupyter que acompanham o repositório \parencite{repo_projeto2026} e aplica-se apenas aos cruzamentos.
-
-Inicialmente, o arquivo de respostas foi lido em formato CSV e suas 23 colunas receberam nomes curtos e padronizados. Entre elas, o carimbo de data e hora e o comentário de texto livre não foram utilizados nas análises. Em seguida, removeram-se espaços duplicados e espaços nas extremidades dos textos, a fim de que respostas idênticas não fossem tratadas como categorias distintas.
-
-Cada resposta foi, então, convertida em um rótulo curto por meio de dicionários de recodificação. Nesse processo, as categorias de algumas variáveis de perfil foram agrupadas, pois as frequências originais, distribuídas em muitas faixas, produziriam grupos com poucos respondentes e tabelas de contingência com várias células vazias. A faixa etária foi organizada em 18 a 21 anos, 22 a 25 anos e 26 anos ou mais, reunindo nesta última as respostas de 26 a 30 anos e de acima de 30 anos. A renda ficou em até 1 salário mínimo (SM), de 1 a 3 SM e mais de 3 SM, que agrega as faixas de 3 a 5 SM, de 5 a 10 SM e de 10 SM ou mais, além da categoria ``não informou'', mantida à parte. As horas semanais no campus foram agrupadas em até 20 horas, de 20 a 30 horas e mais de 30 horas. O número de dias de comparecimento foi dicotomizado em 5 dias e menos de 5 dias, o horário de chegada em das 7h01 às 9h e outro horário, e o horário de partida em até 16h, das 16h01 às 18h e após 18h. O gênero, por sua vez, foi mantido em duas categorias (feminino e masculino), uma vez que não houve respostas nas demais opções.
-
-Os meios de locomoção (a pé, ônibus circular (020), bicicleta pública, veículo por aplicativo, veículo pessoal motorizado e nenhuma das alternativas) e os fatores de escolha (tempo de deslocamento, conforto e segurança) receberam rótulos abreviados. Já as seis avaliações de satisfação, registradas originalmente em categorias textuais, foram convertidas em notas inteiras de 1 a 5, de modo que 1 corresponde a ``muito insatisfeito'', 3 a ``neutro'' e 5 a ``muito satisfeito''. As variáveis categóricas foram definidas como ordenadas quando existe ordem natural entre as categorias, o que permite apresentá-las de forma consistente nas tabelas e nos gráficos.
-
-Além disso, para caracterizar a permanência diária no campus, estimou-se o número de horas por dia a partir do ponto médio de cada faixa de horas semanais, dividido pelo número de dias de comparecimento. Para a faixa aberta ``50 horas ou mais'', atribuiu-se o valor de 55 horas. Por se tratar de uma aproximação baseada em faixas, essa medida é apenas indicativa.
-
-Por fim, verificou-se que nenhuma resposta ficou sem correspondência nos dicionários de recodificação, o que garantiu que as 33 observações permanecessem completas após o tratamento. Cabe notar que a categoria ``não informou'' da renda foi mantida como grupo à parte, e não descartada, de modo que nenhum respondente foi excluído das análises.
 
 \subsection{Métodos Estatísticos}
