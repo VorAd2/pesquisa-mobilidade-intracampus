@@ -1,0 +1,231 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[margin=1.2cm]{geometry}
+\usepackage{xcolor}
+\pagestyle{empty}
+
+\usepackage{minted}
+
+\setminted{
+  breaklines=true,        % wrap long lines
+  breakanywhere=true,     % allow breaks inside long strings/tokens if needed
+  breakautoindent=true,   % keep wrapped lines aligned with the original indent
+  fontsize=\footnotesize,
+  tabsize=4,
+  framesep=2mm,
+  linenos=true,           % line numbers
+  numbersep=6pt,
+}
+
+\usepackage{etoolbox}
+\setminted{breakbefore=\\} % remove if you don't like it
+
+
+\begin{document}
+
+\begin{minted}{python3}
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+from IPython.display import display
+
+sns.set_theme(style="whitegrid", context="notebook")
+plt.rcParams.update({"figure.dpi": 100, "axes.titleweight": "bold"})
+pd.set_option("display.max_columns", 50)
+pd.set_option("display.max_rows", 100)
+pd.set_option("display.width", 200)
+
+bruto = pd.read_csv("dados-brutos.csv")      # <- ajuste o caminho se necessário
+bruto.columns = ["carimbo", "idade", "genero", "renda", "dias", "horas", "chegada", "partida",
+                 "ext_1a", "ext_2a", "ext_ideal", "ext_fator", "ext_tempo", "ext_conforto", "ext_seguranca",
+                 "int_1a", "int_ideal", "int_fator", "int_tempo", "int_conforto", "int_seguranca",
+                 "saida_1a", "comentario"]
+print(bruto.shape[0], "respondentes")
+\end{minted}
+
+\begin{minted}{python3}
+# ---- Dicionários de recodificação (texto original -> rótulo curto) ----
+m_idade = {"18 a 21 anos": "18–21", "22 a 25 anos": "22–25", "26 a 30 anos": "26+", "Acima dos 30 anos": "26+"}
+m_renda = {"Até R$ 1.621,00 (1 SM)": "Até 1 SM",
+           "De R$ 1.621,01 até R$ 4.863,00 (1 a 3 SM)": "1 a 3 SM",
+           "De R$ 4.863,01 até R$ 8.105,00 (3 a 5 SM)": "Mais de 3 SM",
+           "De R$ 8.105,01 até R$ 16.210,00 (5 a 10 SM)": "Mais de 3 SM",
+           "Mais que R$ 16.210,01 (10 SM ou mais)": "Mais de 3 SM",
+           "Prefiro não informar": "Não informou"}
+m_horas = {"Abaixo de 10 horas": "Até 20h", "10 a 20 horas": "Até 20h", "20 a 30 horas": "20–30h",
+           "30 a 40 horas": "Mais de 30h", "40 a 50 horas": "Mais de 30h", "50 horas ou mais": "Mais de 30h"}
+m_chegada = {"7h01 às 9h00": "7h01–9h", "Até 7h": "Outro horário", "9h01 às 12h00": "Outro horário"}
+m_partida = {"10h às 12hr": "Até 16h", "12h01 às 14h00": "Até 16h", "14h01 às 16h00": "Até 16h",
+             "16h01 às 18h00": "16h01–18h", "18h01 à 20h00": "Após 18h"}
+m_transp = {"A Pé": "A pé", "Ônibus Circular (020)": "Ônibus 020", "Bicicleta Pública": "Bicicleta pública",
+            "Veículo por Aplicativo": "Veículo por app",
+            "Veículo Pessoal Motorizado (carro, moto, bicicleta elétrica, etc.)": "Veículo pessoal",
+            "Nenhuma das alternativas": "Nenhuma"}
+m_fator = {"Tempo de Deslocamento": "Tempo", "Conforto": "Conforto", "Segurança": "Segurança"}
+m_nota = {"Muito Insatisfeito": 1, "Insatisfeito": 2, "Neutro": 3, "Satisfeito": 4, "Muito Satisfeito": 5}
+esc = {1: "Muito insatisfeito", 2: "Insatisfeito", 3: "Neutro", 4: "Satisfeito", 5: "Muito satisfeito"}
+
+ord_transp = ["A pé", "Ônibus 020", "Bicicleta pública", "Veículo por app", "Veículo pessoal", "Nenhuma"]
+ord_fator = ["Tempo", "Conforto", "Segurança"]
+
+# remove espaços duplicados/sobrando nos textos antes de mapear
+txt = bruto.replace(r"\s+", " ", regex=True).replace(r"^ | $", "", regex=True)
+\end{minted}
+
+\begin{minted}{python3}
+df = pd.DataFrame()
+
+# ---- Perfil e horários (categorias ordenadas) ----
+df["Faixa etária"] = pd.Categorical(txt["idade"].map(m_idade), ["18–21", "22–25", "26+"], ordered=True)
+df["Gênero"] = pd.Categorical(txt["genero"], ["Feminino", "Masculino"], ordered=True)
+df["Renda"] = pd.Categorical(txt["renda"].map(m_renda), ["Até 1 SM", "1 a 3 SM", "Mais de 3 SM", "Não informou"], ordered=True)
+df["Horas semanais"] = pd.Categorical(txt["horas"].map(m_horas), ["Até 20h", "20–30h", "Mais de 30h"], ordered=True)
+df["Dias (nº)"] = bruto["dias"].astype(int)
+df["Dias no campus"] = pd.Categorical(np.where(df["Dias (nº)"] == 5, "5 dias", "Menos de 5 dias"), ["5 dias", "Menos de 5 dias"], ordered=True)
+df["Horário de chegada"] = pd.Categorical(txt["chegada"].map(m_chegada), ["7h01–9h", "Outro horário"], ordered=True)
+df["Horário de partida"] = pd.Categorical(txt["partida"].map(m_partida), ["Até 16h", "16h01–18h", "Após 18h"], ordered=True)
+
+# ---- Meios de deslocamento ----
+df["Chegada: 1ª opção"] = pd.Categorical(txt["ext_1a"].map(m_transp), ord_transp, ordered=True)
+df["Chegada: 2ª opção"] = pd.Categorical(txt["ext_2a"].map(m_transp), ord_transp, ordered=True)
+df["Chegada: ideal"] = pd.Categorical(txt["ext_ideal"].map(m_transp), ord_transp, ordered=True)
+df["Interno: 1ª opção"] = pd.Categorical(txt["int_1a"].map(m_transp), ord_transp, ordered=True)
+df["Interno: ideal"] = pd.Categorical(txt["int_ideal"].map(m_transp), ord_transp, ordered=True)
+df["Saída: 1ª opção"] = pd.Categorical(txt["saida_1a"].map(m_transp), ord_transp, ordered=True)
+
+# ---- Fatores de escolha do meio ideal ----
+df["Fator (chegada)"] = pd.Categorical(txt["ext_fator"].map(m_fator), ord_fator, ordered=True)
+df["Fator (interno)"] = pd.Categorical(txt["int_fator"].map(m_fator), ord_fator, ordered=True)
+
+# ---- Percepção: notas de 1 a 5 ----
+df["Chegada: tempo"] = txt["ext_tempo"].map(m_nota)
+df["Chegada: conforto"] = txt["ext_conforto"].map(m_nota)
+df["Chegada: segurança"] = txt["ext_seguranca"].map(m_nota)
+df["Interno: tempo"] = txt["int_tempo"].map(m_nota)
+df["Interno: conforto"] = txt["int_conforto"].map(m_nota)
+df["Interno: segurança"] = txt["int_seguranca"].map(m_nota)
+
+# ---- Horas por dia (estimativa) ----
+ponto_medio = {"Abaixo de 10 horas": 5, "10 a 20 horas": 15, "20 a 30 horas": 25,
+               "30 a 40 horas": 35, "40 a 50 horas": 45, "50 horas ou mais": 55}
+df["Horas/dia (estim.)"] = txt["horas"].map(ponto_medio) / df["Dias (nº)"]
+
+# ---- Listas de colunas usadas nas análises ----
+perfil = ["Faixa etária", "Gênero", "Renda", "Horas semanais", "Horário de chegada", "Horário de partida"]
+transp = ["Chegada: 1ª opção", "Chegada: 2ª opção", "Chegada: ideal", "Interno: 1ª opção", "Interno: ideal", "Saída: 1ª opção"]
+notas_ext = ["Chegada: tempo", "Chegada: conforto", "Chegada: segurança"]
+notas_int = ["Interno: tempo", "Interno: conforto", "Interno: segurança"]
+notas = notas_ext + notas_int
+
+# conferência: nenhuma resposta ficou sem correspondência no mapeamento
+assert df.notna().all().all(), "há respostas sem correspondência nos dicionários"
+
+# ---- Cores fixas dos meios de transporte ----
+cores = {"A pé": "#4C78A8", "Ônibus 020": "#F58518", "Bicicleta pública": "#54A24B",
+         "Veículo por app": "#B279A2", "Veículo pessoal": "#E45756", "Nenhuma": "#9D9D9D"}
+
+df.head()
+\end{minted}
+
+\begin{minted}{python3}
+# Cores do gráfico de Likert (vermelho = insatisfeito, cinza = neutro, verde = satisfeito)
+cores_likert = {1: "#C0392B", 2: "#E8935A", 3: "#D0D0D0", 4: "#8BBF8B", 5: "#2E8B57"}
+cores_fator = {"Tempo": "#4C78A8", "Conforto": "#F58518", "Segurança": "#54A24B"}
+\end{minted}
+
+\section*{Perfil geral}
+
+\begin{minted}{python3}
+partes = [pd.DataFrame(df[notas].mean()).T]
+partes[0].index = [f"Amostra total (n={len(df)})"]
+for g in ["Gênero", "Faixa etária", "Renda", "Horas semanais", "Horário de chegada", "Horário de partida", "Dias no campus"]:
+    m = df.groupby(g, observed=True)[notas].mean()
+    n = df.groupby(g, observed=True).size()
+    m.index = [f"{g}: {i} (n={n[i]})" for i in m.index]
+    partes.append(m)
+medias = pd.concat(partes)
+
+fig, ax = plt.subplots(figsize=(10.5, 11))
+sns.heatmap(medias, annot=True, fmt=".1f", cmap="RdYlGn", vmin=1, vmax=5, linewidths=0.6,
+            cbar_kws={"shrink": 0.6, "label": "Nota média (1 = muito insatisfeito, 5 = muito satisfeito)"}, ax=ax)
+ax.set_title("Nota média de satisfação por grupo"); ax.set_xlabel(""); ax.set_ylabel("")
+ax.tick_params(axis="x", rotation=25)
+plt.tight_layout(); plt.show()
+\end{minted}
+
+\section*{Meio por faixa etária}
+
+\begin{minted}{python3}
+fig, axes = plt.subplots(1, 2, figsize=(12, 4.8))
+for ax, g in zip(axes, ["Faixa etária", "Gênero"]):
+    ct = pd.crosstab(df[g], df["Chegada: 1ª opção"])
+    ct = ct.loc[:, ct.sum() > 0]
+    ct.index = [f"{i}\n(n={ct.loc[i].sum()})" for i in ct.index]
+    ct.plot(kind="bar", stacked=True, ax=ax, color=[cores[c] for c in ct.columns],
+            edgecolor="white", width=0.6)
+    for cont in ax.containers:
+        ax.bar_label(cont, labels=[int(v) if v > 0 else "" for v in cont.datavalues],
+                     label_type="center", color="white", fontweight="bold")
+    ax.set_title(f"Meio de chegada por {g.lower()}")
+    ax.set_xlabel(""); ax.set_ylabel("Nº de pessoas")
+    ax.tick_params(axis="x", rotation=0)
+    ax.legend(title="", fontsize=9)
+sns.despine(); plt.tight_layout(); plt.show()
+\end{minted}
+
+\section*{Removendo veículo pessoal}
+
+\begin{minted}{python3}
+def media_por_grupo(d):
+    partes = []
+    for g in ["Gênero", "Faixa etária"]:
+        m = d.groupby(g, observed=True)[notas].mean()
+        n = d.groupby(g, observed=True).size()
+        m.index = [f"{g}: {i} (n={n[i]})" + ("*" if n[i] < 6 else "") for i in m.index]
+        partes.append(m)
+    return pd.concat(partes)
+
+sem = df[df["Chegada: 1ª opção"] != "Veículo pessoal"]
+tabelas = [(f"Todos (n={len(df)})", media_por_grupo(df)),
+           (f"Sem veículo pessoal (n={len(sem)})", media_por_grupo(sem))]
+
+fig, axes = plt.subplots(1, 2, figsize=(16, 4.2))
+for i, (ax, (titulo, t)) in enumerate(zip(axes, tabelas)):
+    sns.heatmap(t, annot=True, fmt=".1f", cmap="RdYlGn", vmin=1, vmax=5, linewidths=0.6,
+                cbar=(i == 1), cbar_kws={"shrink": 0.8, "label": "Nota média"}, ax=ax)
+    ax.set_title(titulo); ax.set_xlabel(""); ax.set_ylabel("")
+    ax.tick_params(axis="x", rotation=25)
+fig.text(0.01, 0.01, "* grupo com menos de 6 pessoas", fontsize=9, color="#555555")
+plt.tight_layout(rect=[0, 0.04, 1, 1]); plt.show()
+\end{minted}
+
+\section*{Percepcão por categorias}
+
+\begin{minted}{python3}
+itens = notas  # chegada: tempo/conforto/segurança, interno: tempo/conforto/segurança
+d = pd.DataFrame({it: df[it].value_counts(normalize=True) for it in itens}).T.reindex(columns=[1, 2, 3, 4, 5]).fillna(0) * 100
+ini = {1: -(d[1] + d[2] + d[3] / 2), 2: -(d[2] + d[3] / 2), 3: -d[3] / 2, 4: d[3] / 2, 5: d[3] / 2 + d[4]}
+y = np.arange(len(d))
+
+fig, ax = plt.subplots(figsize=(11, 4.8))
+for k in [1, 2, 3, 4, 5]:
+    ax.barh(y, d[k].values, left=ini[k].values, color=cores_likert[k], edgecolor="white", height=0.65, label=esc[k])
+ax.axvline(0, color="#333333", linewidth=1)
+ax.set_yticks(y); ax.set_yticklabels(d.index); ax.invert_yaxis()
+for lbl in ax.get_yticklabels():                      # destaca os itens de conforto
+    if "conforto" in lbl.get_text():
+        lbl.set_fontweight("bold")
+for yi, it in zip(y, d.index):                        # média e % insatisfeito ao lado de cada barra
+    insat = d.loc[it, [1, 2]].sum()
+    ax.text(103, yi, f"média {df[it].mean():.2f} | {insat:.0f}% insat.", va="center", fontsize=9,
+            fontweight="bold" if "conforto" in it else "normal")
+ax.set_xlim(-100, 100); ax.set_xticks([-100, -50, 0, 50, 100]); ax.set_xticklabels(["100", "50", "0", "50", "100"])
+ax.set_xlabel("% das respostas  (← insatisfeito | satisfeito →)")
+# ax.set_title(f"Satisfação na amostra toda (n={len(df)})")
+ax.legend(loc="lower center", bbox_to_anchor=(0.45, -0.38), ncol=5, frameon=False, fontsize=8)
+sns.despine(left=True); plt.tight_layout(); plt.subplots_adjust(right=0.78); plt.show()
+\end{minted}
+
+
+\end{document}
